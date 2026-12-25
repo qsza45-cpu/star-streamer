@@ -1,5 +1,5 @@
 // 사이트에 나오는 글은 모두 여기에 있어요. 고칠 때 이 파일만 바꾸면 돼요.
-const CRACK_URL = '';
+const CRACK_URL = 'https://crack.wrtn.ai/detail/6b2e4d008e88307ae960821c';
 const WHO = {
   judge: {
     nick: '심연의재판관', name: '윤재하', title: '심연의 재판관', color: '#8cbaff', age: '30대 초반으로 보임',
