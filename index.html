@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>성좌가 후원하는 스트리머입니다</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><b class="brand">온밤</b><span class="crumb">공포 · 괴담</span><a class="crack" id="crack" target="_blank" rel="noopener" hidden>크랙에서 대화하기</a><button class="wallet" id="wallet"><i class="coin"></i><span id="coins">0</span></button></header>
+<div class="wrap">
+ <main>
+  <section class="player" id="player" aria-label="방송 화면">
+   <div class="scene" id="scene"></div><div class="noise"></div><div class="beam" id="beam"></div>
+   <div class="peek" id="peek"></div>
+   <div class="osd"><span class="live" id="live">LIVE</span><span class="eye"><svg viewBox="0 0 24 24"><path d="M2 12s4-6.500 10-6.500S22 12 22 12s-4 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="views">5</span></span></div>
+   <div class="toast" id="toast" role="status"></div>
+   <div class="sub" id="sub" aria-live="polite"></div>
+   <div class="ask" id="ask"></div>
+   <div class="after" id="after"></div>
+   <div class="ctrl"><div class="bar"><i></i></div><button id="pause" aria-label="일시 정지"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg></button><button id="sound" aria-label="소리 켜기"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9z"/><path class="on" d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12"/></svg></button><span class="now">실시간 <em id="clock">00:13:13</em></span><button class="stop" id="stop">방송 종료</button><button id="full" aria-label="크게 보기"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none"/></svg></button></div>
+  </section>
+  <div class="head"><img src="img/logo_star.webp" alt=""><div><h1>문 닫은 병원에서 번호표를 뽑았는데 제 차례래요</h1><p>괴담 · 야외 · 새벽 방송</p></div><button class="follow" id="follow">구독</button></div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <section class="panel" id="panel"></section>
+ </main>
+ <aside class="chat" id="chat"><div class="rank" id="rank"></div><div class="log" id="log"></div><form id="form"><input id="say" maxlength="60" autocomplete="off" placeholder="방송 주인으로 말하기" aria-label="채팅"><button>보내기</button></form></aside>
+</div>
+<div class="gate" id="gate"><div class="cols" id="cols"></div><div class="gatein"><span class="live">LIVE</span><img src="img/logo_star.webp" alt="성좌가 후원하는 스트리머입니다"><p>망한 괴담 방송의 단골 다섯 명이 전부 신이었다</p><button id="enter">방송 켜기</button></div></div>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
